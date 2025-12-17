@@ -3,10 +3,10 @@ package com.usermanagement.server.service.impl;
 import com.usermanagement.server.dto.request.SignupRequest;
 import com.usermanagement.server.dto.response.UserResponse;
 import com.usermanagement.server.entity.User;
+import com.usermanagement.server.exception.ResourceNotFoundException;
 import com.usermanagement.server.repository.UserRepository;
 import com.usermanagement.server.service.UserService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
